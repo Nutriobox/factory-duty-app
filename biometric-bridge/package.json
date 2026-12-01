@@ -1,0 +1,12 @@
+{
+  "name": "sukhna-biometric-bridge",
+  "version": "1.0.0",
+  "description": "eSSL/ZKTeco ADMS push receiver that writes punches to Supabase for Sukhna Ops.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

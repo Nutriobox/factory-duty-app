@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".DutyApp"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:roundIcon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FactoryDuty">
+
+        <!-- Sukhna Ops entry (launcher in the "ops" flavor). -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.FactoryDuty" />
+
+        <!-- Washroom Monitor kiosk entry (launcher in the "kiosk" flavor). -->
+        <activity
+            android:name=".kiosk.KioskActivity"
+            android:exported="true"
+            android:label="Washroom Monitor"
+            android:theme="@style/Theme.FactoryDuty" />
+    </application>
+
+</manifest>

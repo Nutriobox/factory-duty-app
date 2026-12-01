@@ -1,0 +1,4 @@
+<resources>
+    <!-- Overrides the app name for the kiosk flavor only. -->
+    <string name="app_name">Washroom Monitor</string>
+</resources>

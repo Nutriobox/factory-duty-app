@@ -1,0 +1,4 @@
+<resources>
+    <!-- Base app theme. Compose draws the Material 3 UI; this sets the window. -->
+    <style name="Theme.FactoryDuty" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>
